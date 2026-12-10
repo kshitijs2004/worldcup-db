@@ -1,6 +1,6 @@
 # Defaults match the connection settings used by the project scripts.
 PSQL ?= psql
-DB_USER ?= freecodecamp
+DB_USER ?= kshitijs2004
 DB_NAME ?= worldcup
 
 .PHONY: help check queries import
